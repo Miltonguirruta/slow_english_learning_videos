@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "episode": 2,
+  "title": "Quanto custa o café — cartão de crédito corrigido",
+  "status": "export_completed",
+  "videoexpress_export_id": "839131",
+  "duration_seconds": 109.56,
+  "format": {
+    "container": "mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 25
+  },
+  "tools": [
+    "Artistly Photo Editor",
+    "VideoExpress",
+    "CloneVoice — áudios autorizados arquivados"
+  ],
+  "changed_scenes": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "correction": "Cartão semelhante a panfleto substituído por cartão azul pequeno com chip na mão direita de Lucas.",
+  "artistly_image_id": "01a2531f-c865-71c2-b31f-96203bfd4c01",
+  "replacement_clips": [
+    {
+      "dialogue": "Can I pay by card?",
+      "speaker": "Lucas",
+      "library_id": "52080371",
+      "uuid": "0aacfe0f-a66b-4942-a422-a411b186d451",
+      "duration_seconds": 5
+    },
+    {
+      "dialogue": "Yes, of course.",
+      "speaker": "Emily",
+      "library_id": "52080390",
+      "uuid": "7c2efa48-bcf8-46ff-8fae-3f41d2854181",
+      "duration_seconds": 5
+    }
+  ],
+  "narration": {
+    "language": "pt-BR",
+    "voice": "Rafael Rodrigues",
+    "source": "Áudios CloneVoice existentes reutilizados; sem nova geração nesta correção"
+  },
+  "review": {
+    "sampled_frames_per_replacement": 10,
+    "observations": "Nas amostras revisadas, cartão pequeno com chip na mão direita, sem mãos extras ou vapor observados.",
+    "technical": "Decodificação completa do MP4 concluída sem erro.",
+    "limitations": "Amostragem não comprova ausência de defeitos em todos os quadros nem nova auditoria integral de sincronização labial."
+  },
+  "storage": "MP4 e evidências no arquivo local e exportação no VideoExpress; mídia completa não incluída neste repositório.",
+  "previous_export_preserved": "760122"
+}
