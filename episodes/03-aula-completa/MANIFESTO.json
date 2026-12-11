@@ -1,0 +1,378 @@
+{
+  "stage": "completed",
+  "duration": 149.36,
+  "scene_count": 35,
+  "scenes": [
+    {
+      "kind": "card",
+      "en": "Where is the station?",
+      "pt": "Onde fica a esta��o?",
+      "tip": "OU�A � ENTENDA � PRATIQUE",
+      "source": "narracao-01.mp3",
+      "start": 0,
+      "duration": 6.16
+    },
+    {
+      "kind": "card",
+      "en": "Where is the station?",
+      "pt": "Onde fica a esta��o?",
+      "tip": "OU�A � ENTENDA � PRATIQUE",
+      "source": "narracao-01.mp3",
+      "start": 6.16,
+      "duration": 5.28
+    },
+    {
+      "kind": "video",
+      "key": "B01",
+      "source": "E03-ESTACAO B01_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.32,
+      "duration": 3.12,
+      "speaker": "LUCAS",
+      "en": "Excuse me, where is the station?",
+      "pt": "Com licen�a, onde fica a esta��o?",
+      "tip": "OU�A A CONVERSA"
+    },
+    {
+      "kind": "video",
+      "key": "B02",
+      "source": "E03-ESTACAO B02_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.64,
+      "duration": 2.28,
+      "speaker": "EMILY",
+      "en": "Go straight ahead.",
+      "pt": "Siga em frente.",
+      "tip": "OU�A A CONVERSA"
+    },
+    {
+      "kind": "video",
+      "key": "B03",
+      "source": "E03-ESTACAO B03_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 0.48,
+      "duration": 2.48,
+      "speaker": "EMILY",
+      "en": "Then turn left.",
+      "pt": "Depois vire � esquerda.",
+      "tip": "OU�A A CONVERSA"
+    },
+    {
+      "kind": "video",
+      "key": "B04",
+      "source": "E03-ESTACAO B04_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 0,
+      "duration": 2.68,
+      "speaker": "LUCAS",
+      "en": "Thanks for your help!",
+      "pt": "Obrigado pela ajuda!",
+      "tip": "OU�A A CONVERSA"
+    },
+    {
+      "kind": "card",
+      "en": "Excuse me",
+      "pt": "Com licen�a",
+      "tip": "Use para chamar algu�m com educa��o.",
+      "source": "narracao-02.mp3",
+      "start": 0,
+      "duration": 9.36
+    },
+    {
+      "kind": "video",
+      "key": "B01",
+      "source": "E03-ESTACAO B01_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.32,
+      "duration": 3.12,
+      "speaker": "LUCAS",
+      "en": "Excuse me, where is the station?",
+      "pt": "Com licen�a, onde fica a esta��o?",
+      "tip": "OU�A E REPITA"
+    },
+    {
+      "kind": "card",
+      "en": "Excuse me, where is the station?",
+      "pt": "Com licen�a, onde fica a esta��o?",
+      "tip": "REPITA A PERGUNTA",
+      "source": null,
+      "start": 0,
+      "duration": 3
+    },
+    {
+      "kind": "card",
+      "en": "Where is�? / The station",
+      "pt": "Onde fica�? / A esta��o",
+      "tip": "Monte a pergunta sobre a localiza��o.",
+      "source": "narracao-03.mp3",
+      "start": 0,
+      "duration": 6.56
+    },
+    {
+      "kind": "card",
+      "en": "Where is�? / The station",
+      "pt": "Onde fica�? / A esta��o",
+      "tip": "Monte a pergunta sobre a localiza��o.",
+      "source": "narracao-03.mp3",
+      "start": 6.56,
+      "duration": 6.0
+    },
+    {
+      "kind": "card",
+      "en": "Como voc� perguntaria?",
+      "pt": "Com licen�a, onde fica a esta��o?",
+      "tip": "SUA VEZ � RESPONDA EM VOZ ALTA",
+      "source": null,
+      "start": 0,
+      "duration": 3
+    },
+    {
+      "kind": "video",
+      "key": "B01",
+      "source": "E03-ESTACAO B01_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.32,
+      "duration": 3.12,
+      "speaker": "LUCAS",
+      "en": "Excuse me, where is the station?",
+      "pt": "Com licen�a, onde fica a esta��o?",
+      "tip": "CONFIRA SUA RESPOSTA"
+    },
+    {
+      "kind": "card",
+      "en": "Go straight ahead.",
+      "pt": "Siga em frente.",
+      "tip": "Uma instru��o para continuar na mesma dire��o.",
+      "source": "narracao-04.mp3",
+      "start": 0,
+      "duration": 7.88
+    },
+    {
+      "kind": "video",
+      "key": "B02",
+      "source": "E03-ESTACAO B02_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.64,
+      "duration": 2.28,
+      "speaker": "EMILY",
+      "en": "Go straight ahead.",
+      "pt": "Siga em frente.",
+      "tip": "OU�A E REPITA"
+    },
+    {
+      "kind": "card",
+      "en": "Go straight ahead.",
+      "pt": "Siga em frente.",
+      "tip": "REPITA EM VOZ ALTA",
+      "source": null,
+      "start": 0,
+      "duration": 2.8
+    },
+    {
+      "kind": "card",
+      "en": "Then turn left.",
+      "pt": "Depois vire � esquerda.",
+      "tip": "Then = depois � Turn left = vire � esquerda",
+      "source": "narracao-05.mp3",
+      "start": 0,
+      "duration": 9.16
+    },
+    {
+      "kind": "video",
+      "key": "B03",
+      "source": "E03-ESTACAO B03_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 0.48,
+      "duration": 2.48,
+      "speaker": "EMILY",
+      "en": "Then turn left.",
+      "pt": "Depois vire � esquerda.",
+      "tip": "OU�A E REPITA"
+    },
+    {
+      "kind": "card",
+      "en": "Then turn left.",
+      "pt": "Depois vire � esquerda.",
+      "tip": "REPITA EM VOZ ALTA",
+      "source": null,
+      "start": 0,
+      "duration": 2.8
+    },
+    {
+      "kind": "card",
+      "en": "Sua vez!",
+      "pt": "Como dizer �siga em frente�?",
+      "tip": "Tente lembrar sem olhar a resposta.",
+      "source": "narracao-06.mp3",
+      "start": 0,
+      "duration": 6.4
+    },
+    {
+      "kind": "card",
+      "en": "Pense em ingl�s",
+      "pt": "Siga em frente.",
+      "tip": "SUA VEZ � RESPONDA EM VOZ ALTA",
+      "source": null,
+      "start": 0,
+      "duration": 3
+    },
+    {
+      "kind": "video",
+      "key": "B02",
+      "source": "E03-ESTACAO B02_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.64,
+      "duration": 2.28,
+      "speaker": "EMILY",
+      "en": "Go straight ahead.",
+      "pt": "Siga em frente.",
+      "tip": "CONFIRA SUA RESPOSTA"
+    },
+    {
+      "kind": "card",
+      "en": "Mais um desafio",
+      "pt": "Como dizer �depois vire � esquerda�?",
+      "tip": "Responda antes de ouvir o modelo.",
+      "source": "narracao-07.mp3",
+      "start": 0,
+      "duration": 5.72
+    },
+    {
+      "kind": "card",
+      "en": "Pense em ingl�s",
+      "pt": "Depois vire � esquerda.",
+      "tip": "SUA VEZ � RESPONDA EM VOZ ALTA",
+      "source": null,
+      "start": 0,
+      "duration": 3
+    },
+    {
+      "kind": "video",
+      "key": "B03",
+      "source": "E03-ESTACAO B03_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 0.48,
+      "duration": 2.48,
+      "speaker": "EMILY",
+      "en": "Then turn left.",
+      "pt": "Depois vire � esquerda.",
+      "tip": "CONFIRA SUA RESPOSTA"
+    },
+    {
+      "kind": "card",
+      "en": "Thanks for your help!",
+      "pt": "Obrigado pela ajuda!",
+      "tip": "Use para agradecer a quem te orientou.",
+      "source": "narracao-08.mp3",
+      "start": 0,
+      "duration": 7.96
+    },
+    {
+      "kind": "video",
+      "key": "B04",
+      "source": "E03-ESTACAO B04_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 0,
+      "duration": 2.68,
+      "speaker": "LUCAS",
+      "en": "Thanks for your help!",
+      "pt": "Obrigado pela ajuda!",
+      "tip": "OU�A E REPITA"
+    },
+    {
+      "kind": "card",
+      "en": "Thanks for your help!",
+      "pt": "Obrigado pela ajuda!",
+      "tip": "REPITA O AGRADECIMENTO",
+      "source": null,
+      "start": 0,
+      "duration": 2.8
+    },
+    {
+      "kind": "card",
+      "en": "Vamos revisar",
+      "pt": "Ou�a a conversa inteira mais uma vez.",
+      "tip": "Tente entender antes de ler a tradu��o.",
+      "source": "narracao-09.mp3",
+      "start": 0,
+      "duration": 5.76
+    },
+    {
+      "kind": "video",
+      "key": "B01",
+      "source": "E03-ESTACAO B01_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.32,
+      "duration": 3.12,
+      "speaker": "LUCAS",
+      "en": "Excuse me, where is the station?",
+      "pt": "Com licen�a, onde fica a esta��o?",
+      "tip": "REVIS�O FINAL"
+    },
+    {
+      "kind": "video",
+      "key": "B02",
+      "source": "E03-ESTACAO B02_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 1.64,
+      "duration": 2.28,
+      "speaker": "EMILY",
+      "en": "Go straight ahead.",
+      "pt": "Siga em frente.",
+      "tip": "REVIS�O FINAL"
+    },
+    {
+      "kind": "video",
+      "key": "B03",
+      "source": "E03-ESTACAO B03_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 0.48,
+      "duration": 2.48,
+      "speaker": "EMILY",
+      "en": "Then turn left.",
+      "pt": "Depois vire � esquerda.",
+      "tip": "REVIS�O FINAL"
+    },
+    {
+      "kind": "video",
+      "key": "B04",
+      "source": "E03-ESTACAO B04_ One locked vertical 5-second shot of the se___.mp4",
+      "start": 0,
+      "duration": 2.68,
+      "speaker": "LUCAS",
+      "en": "Thanks for your help!",
+      "pt": "Obrigado pela ajuda!",
+      "tip": "REVIS�O FINAL"
+    },
+    {
+      "kind": "video",
+      "key": "bye",
+      "source": "12-REV3 EMILY-GOODBYE_ One continuous locked 5-second medium-wi___.mp4",
+      "start": 0,
+      "duration": 5,
+      "speaker": "EMILY",
+      "en": "See you! Have a lovely day!",
+      "pt": "At� mais! Tenha um �timo dia!",
+      "tip": "DESPEDIDA"
+    },
+    {
+      "kind": "card",
+      "en": "Muito bem!",
+      "pt": "Voc� j� sabe pedir dire��es.",
+      "tip": "Pergunte � Entenda � Agrade�a",
+      "source": "narracao-10.mp3",
+      "start": 0,
+      "duration": 8.16
+    }
+  ],
+  "narration_count": 10,
+  "verification": "Full decode passed",
+  "previous_export_preserved": "767282",
+  "project_title": "Onde fica a esta��o � Aula completa � Epis�dio 03",
+  "qa": {
+    "sync": "Original paired English audio and video preserved at identical trim points and speed; mouth poses vary across reviewed samples. No new full perceptual audio audit performed.",
+    "visual": "Reviewed all 35 scene samples and five time samples of each of five source dialogue segments in final composition; no extra limbs or collisions observed in those samples.",
+    "limits": "Sampled visual review does not prove absence of defects in every frame.",
+    "max_scene_seconds": 9.36,
+    "decode": "Full file decode passed"
+  },
+  "export_id": "843465",
+  "export_quality": "High / FullHD / mp4",
+  "delivery_file": "Onde-fica-a-estacao-Episodio-03-Aula-completa.mp4",
+  "approved_by_user_on": "2026-12-11",
+  "model_status": "current_approved_model",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 25,
+    "container": "mp4"
+  },
+  "media_storage": "V�deo e ativos completos no arquivo local e no VideoExpress; n�o inclu�dos neste reposit�rio.",
+  "sha256": "59d1e7f3429232ec26b10b71910ab26e7fb3fb331e1180adab56bb3151a35cc3"
+}

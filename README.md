@@ -1,3 +1,23 @@
+# Modelo aprovado vigente — episódio 03 completo
+
+Milton aprovou **Onde fica a estação — Aula completa — Episódio 03** em **11/12/2026**.
+
+**149,36 segundos · 35 cenas · exportação VideoExpress 843465 · vertical Full HD**
+
+Este é o modelo para os próximos capítulos: abertura e explicações em português, conversa em inglês, legendas bilíngues, prática de repetição, desafios antes da resposta, revisão final e despedida. Cenas de até dez segundos, sem alongamento desnecessário; revisão física e labial obrigatória.
+
+- [Padrão para próximos trabalhos](modelo-aprovado/PADRAO-PARA-PROXIMOS-TRABALHOS.md)
+- [Manifesto do modelo vigente](modelo-aprovado/MANIFESTO.json)
+- [Roteiro da aula aprovada](episodes/03-aula-completa/ROTEIRO.md)
+- [Registro de montagem e verificações](episodes/03-aula-completa/MANIFESTO.json)
+- [Narrações CloneVoice](episodes/03-aula-completa/NARRACOES.json)
+
+O GitHub contém instruções e registros. O MP4 completo está no arquivo local do projeto e no VideoExpress, exportação 843465; não está hospedado neste repositório. Preservar versões anteriores e não iniciar novo capítulo sem solicitação.
+
+---
+
+## Histórico da adaptação
+
 # Inglês na vida real — padrão de Milton
 
 Adaptação do [workflow original](https://github.com/ai-playbooks/slow_english_learning_videos) para aulas de português para inglês.
@@ -10,7 +30,7 @@ Leia [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) antes de produzir ou corrigir um epis�
 - Legendas explicativas bilíngues, pausas úteis e cenas de até 10 segundos.
 - Revisão obrigatória de mãos, anatomia, objetos, continuidade e sincronização labial.
 
-## Projeto mais recente
+## Projeto anterior — registro preservado
 
 **Episódio 02 — Quanto custa o café — cartão de crédito corrigido**  
 Exportação VideoExpress **839131** · 109,56 segundos · vertical Full HD MP4.

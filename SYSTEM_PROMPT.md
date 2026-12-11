@@ -1,3 +1,13 @@
+# Referência aprovada vigente
+
+Antes de produzir ou corrigir aulas, ler [o padrão aprovado](modelo-aprovado/PADRAO-PARA-PROXIMOS-TRABALHOS.md) e [o manifesto](modelo-aprovado/MANIFESTO.json). O modelo vigente é o episódio 03 completo, exportação 843465, aprovado pelo usuário em 11/12/2026.
+
+Aplicar sua estrutura pedagógica: objetivo em português → conversa em inglês → explicação de cada expressão → repetição com pausa útil → desafios antes da resposta → revisão da conversa → despedida e conclusão. Alternar diálogos animados e cartões didáticos escuros e dourados. Duração de dois a três minutos é referência para aulas de escopo semelhante; não alongar artificialmente nem impor 35 cenas a todos os episódios.
+
+As regras abaixo continuam válidas. Em diferenças sobre modelo, estrutura pedagógica e duração de referência, prevalece o padrão aprovado vigente. Não iniciar outro capítulo só por ler estes arquivos.
+
+---
+
 # Produção de aulas de inglês — padrão de Milton
 
 ## Retomada e aplicativos

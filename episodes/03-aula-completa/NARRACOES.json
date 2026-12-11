@@ -1,0 +1,19 @@
+{
+  "service": "CloneVoice",
+  "voice": "Rafael Rodrigues",
+  "language": "Portuguese",
+  "speed": 1,
+  "status": "generated_and_downloaded",
+  "audios": [
+    {"name":"01 Abertura","id":"01a25d87-127e-71b4-9680-a0b9d0589c53"},
+    {"name":"02 Com licen�a","id":"01a25d87-b735-70bd-8073-b694f3549eb9"},
+    {"name":"03 Onde fica","id":"01a25d88-381c-7162-9db7-2e95b60f5a2b"},
+    {"name":"04 Em frente","id":"01a25d88-d8de-73c6-9e96-26cd92607381"},
+    {"name":"05 Esquerda","id":"01a25d89-1fe3-7378-ab1c-39e73cd39dc9"},
+    {"name":"06 Desafio","id":"01a25d89-64e6-7127-b7bf-9779b8abd906"},
+    {"name":"07 Desafio esquerda","id":"01a25d89-a774-7174-b45d-8a5821f1ba21"},
+    {"name":"08 Agradecimento","id":"01a25d89-e253-70d7-a634-8838d65f2b51"},
+    {"name":"09 Revis�o","id":"01a25d8a-1cfb-7126-b97c-305bdbe3b405"},
+    {"name":"10 Encerramento","id":"01a25d8a-7a32-72b5-8614-3a2925ef9dae"}
+  ]
+}

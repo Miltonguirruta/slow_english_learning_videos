@@ -1,0 +1,25 @@
+{
+  "project_title": "Onde fica a esta��o � Aula completa � Epis�dio 03",
+  "export_id": "843465",
+  "duration": 149.36,
+  "scene_count": 35,
+  "approved_by_user_on": "2026-12-11",
+  "model_status": "current_approved_model",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 25,
+    "container": "mp4"
+  },
+  "sha256": "59d1e7f3429232ec26b10b71910ab26e7fb3fb331e1180adab56bb3151a35cc3",
+  "policy_file": "PADRAO-PARA-PROXIMOS-TRABALHOS.md",
+  "episode_manifest": "../episodes/03-aula-completa/MANIFESTO.json",
+  "max_scene_seconds": 9.36,
+  "physical_review_required": true,
+  "previous_models_preserved": [
+    "760122",
+    "839131",
+    "767282"
+  ],
+  "media_storage": "V�deo e ativos completos no arquivo local e no VideoExpress; n�o inclu�dos neste reposit�rio."
+}
